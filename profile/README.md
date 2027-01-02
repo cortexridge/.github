@@ -19,10 +19,10 @@ CortexRidge builds software for the people who keep data systems running — dev
 We publish working notes from the operational layer: PostgreSQL, ClickHouse, MySQL, MongoDB, and what it takes to run them at production scale.
 
 <!-- BLOG:START -->
+- [PostgreSQL: the right password in the wrong hands](https://cortexridge.com/blog/postgresql-right-password-wrong-hands/) — An attacker with a stolen PostgreSQL password tries COPY FROM PROGRAM and pg_authid next. See the errors in your log, and block the address with pgCurfew.
 - [Secure PostgreSQL against brute-force attacks with pgCurfew](https://cortexridge.com/blog/pgcurfew-block-postgresql-brute-force-attacks/) — Secure your PostgreSQL database: pgCurfew is free and open source, reads the PostgreSQL and PgBouncer logs, and blocks an IP address after 6 failed logins.
 - [pgSherpa: a PostgreSQL companion for your Mac, now on the Mac App Store](https://cortexridge.com/blog/pgsherpa-postgresql-companion-mac-app-store/) — pgSherpa is a free PostgreSQL companion for macOS, now on the Mac App Store: health, security, cloud events on AWS, DigitalOcean and Supabase, read-only SQL.
 - [How to Reduce PostgreSQL Memory Usage and Cut Your Cloud Bill in Half](https://cortexridge.com/blog/reduce-postgresql-memory-usage-cloud-bill/) — How to reduce PostgreSQL memory usage and your cloud bill: one pooler setting took a customer from 93% memory to 50%, and from $630 to $320 a month.
-- [SQL vs PL/pgSQL in PostgreSQL: Plan Caching](https://cortexridge.com/blog/postgresql-sql-vs-plpgsql-functions-in-loops/) — SQL vs PL/pgSQL functions in PostgreSQL 16: why a SQL function is re-planned on every loop call, how to reduce plan time.
 <!-- BLOG:END -->
 
 All articles at **[cortexridge.com/blog](https://cortexridge.com/blog/)**.
